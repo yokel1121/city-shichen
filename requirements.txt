@@ -1,0 +1,5 @@
+numpy
+opencv-python-headless
+Pillow
+astral>=3.2,<4
+tzdata

@@ -1,0 +1,13 @@
+interface:
+  display_name: 城市十二时辰
+  short_description: 只输入城市名，自动选取当地意象，以景物为指针生成十二时辰卡点短片
+  default_prompt: 使用 $city-shichen 制作杭州。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
