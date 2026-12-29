@@ -84,7 +84,7 @@ python "$S/scripts/plan.py" 杭州
 python "$S/scripts/plan.py" --light
 ```
 
-按 [制作规则](SKILL.md) 完成 12 项分镜，放入对应图片与 `master.wav`。每次修改配置后都要更新 `board.json`。
+按 [制作规则](SKILL.md) 完成 12 项分镜，放入对应图片与 `master.wav`。使用较长配乐时，可先[从全曲选段并做换乐预览](SKILL.md#配乐选择与预览)。每次修改配置后都要更新 `board.json`。
 
 ```bash
 python "$S/scripts/plan.py"
